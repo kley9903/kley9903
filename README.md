@@ -1,16 +1,19 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./hero.png">
+  <img src="./hero.gif" width="100%" alt="Kley — Exploring AI-assisted development &amp; practical automation">
+</picture>
 
-<!--
-**kley9903/kley9903** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>&lt;/&gt;&ensp;<a href="https://github.com/kley9903/smart-study-planner-g8">Smart Study Planner</a></h3>
+      <p>A group web prototype for organizing coursework, deadlines and study time.</p>
+      <p><a href="https://smart-study-planner-g8.pages.dev/">Live demo&nbsp;↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>λ&ensp;<a href="https://github.com/kley9903/GameAutomation">GameAutomation</a></h3>
+      <p>A public repository for game automation releases.</p>
+      <p><a href="https://github.com/kley9903/GameAutomation/releases">Releases&nbsp;↗</a></p>
+    </td>
+  </tr>
+</table>
