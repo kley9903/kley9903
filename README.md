@@ -5,7 +5,7 @@
   <img src="./assets/kley-desktop-light.svg" width="100%" alt="Kley">
 </picture>
 
-I'm a Year 2 Computer Science student at HKUST.
+I'm a Year 2 Computer Science student at HKUST.<br>
 I love making things.
 
 ### Coding languages
